@@ -27,7 +27,7 @@ pnpm register-commands    # Discordスラッシュコマンドを登録（環境
 
 ### CI / CD
 
-- **CI** (`ci.yml`): PR時にformat / lint / typecheck / testを実行。renovate PRはclaude-renovate-reviewで自動レビュー+auto-merge。人間PRはclaude-code-actionでレビュー。`ok`ジョブ（alls-green gate）が唯一のrequired check。
+- **CI** (`ci.yml`): PR時にformat / lint / typecheck / testを実行。renovate PRはclaude-renovate-reviewで自動レビュー+auto-merge。`ok`ジョブ（alls-green gate）が唯一のrequired check。
 - **Deployment** (`deployment.yml`): mainへのpush時にtypecheck → deploy → register-commandsを実行
 - GitHub ActionsはSHAピン留め済み（`pinact`で管理）
 
